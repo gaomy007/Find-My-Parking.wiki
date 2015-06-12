@@ -1,0 +1,2 @@
+Welcome to the Find-My-Parking wiki!
+Find My Parking is a android app to record parking location for retreiving later. It uses Google Map API and android GPS packages to get fine location. Also, it employs SQLite database to save parking history. Becasue the location service usually is unpredicatable in time consuming, I made the app multi-threaded so that the delay of getting location will not affect the user experience.  
